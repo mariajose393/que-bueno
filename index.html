@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>que bueno</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        header {
+            background-image: url(images/croissants.jpg);
+            background-size: cover;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        header #titulo h1 {
+            color: white;
+            text-shadow: 3px 3px 5px black;
+            font-size: 3em;
+            text-align: center;
+        }
+        header #titulo h2 {
+            color: antiquewhite;
+            text-shadow: 3px 3px 5px black;
+            text-align: center;
+        }
+        nav {
+            background-color: brown;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px;
+
+        }
+        nav a {
+            color: aliceblue;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        nav a:hover {
+            color: lightsalmon;
+            font-weight: bold;
+            text-shadow: 3px 3px 5px black;
+        }
+        section .indice {
+            display: flex;
+            justify-content: center;
+            color: chocolate;
+            padding: 20px;
+        }
+        section#quienes-somos {
+            background-color:lightsalmon;
+        }
+        #contenedor-quienes {
+           display: flex;
+           padding: 30px;
+        }
+        #contenedor-quienes #izq {
+            width: 50%;
+            justify-content: center;
+        }
+        #contenedor-quienes #izq img {
+            width: 70%;
+            justify-content: center;
+            text-align: center;
+        }
+        #contenedor-quienes #dch {
+            width: 50%;
+        }
+        
+        section#opiniones-clientes {
+            background-color: lightcyan;
+        }
+        #contenedor-opiniones {
+           display: flex;
+           padding: 30px;
+           justify-content: center;
+           text-align: center;
+        }
+        .opiniones {
+            background-color: white;
+            width: 30%;
+            padding: 10px;
+            justify-content: center;
+        }
+        .opiniones img {
+            width: 80%;
+            border-radius: 50%;
+            justify-content: center;
+        }
+        footer {
+            background-color: grey;
+            color: white;
+            padding: 20px;
+            display: flex;
+        }
+        footer .caja {
+            width: 33%;
+            padding: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+   <header>
+        <div id="titulo">
+        <h1>¡Qué bueno!</h1>
+        <h2>Los dulces que no conseguirás olvidar</h2>
+    </div>
+  </header> 
+  <nav>
+   <a href="#">Inicio</a>
+   <a href="#">Quienes Somos</a>
+   <a href="#">Dónde estamos</a>
+   <a href="#">Contacto</a>
+  </nav> 
+  <section id="quienes-somos">
+    <h2 class="indice">Quienes somos</h2>
+    <div id="contenedor-quienes">
+    <div id="izq"><img src="images/repostera.avif" alt="">
+
+    </div>
+    <div id="dch">
+        <h2>Un equipo de reposteros jóvenes</h2>
+        <p>que hacen de este obrador una experiencia que no podrás olvidar.</p>
+        <p>Palmeritas, tartas de queso, tartas de la abuela, pasteles de todos los sabores y muchas cosas más, que si pruebas no querrás dejar de comer.
+        </p>
+    </div>
+  </div>  
+  </section>
+ 
+   <section id="opiniones-clientes">
+    <h2 class="indice">Opiniones de nuestros clientes</h2>
+    <div id="contenedor-opiniones">
+    <div class="opiniones">
+        <img src="images/cliente1.jpg" alt="">
+        <p>"Nunca había probado unas palmeritas como las de ¡Qué bueno!"</p>
+    </div>
+    <div class="opiniones">
+        <img src="images/cliente2.png" alt="">
+        <p>"Buenísimo todo, había tantas cosas que no sabía que elegir. Deseando repetir!"</p>
+    </div>
+    <div class="opiniones">
+        <img src="images/cliente3.jpg" alt="">
+        <p>"La mejor tarta de queso que he probado nunca"</p>
+    </div>
+    </div>
+  </section>
+  <footer>
+    <div class="caja">
+        <h2>Enlaces</h2>
+        <a href="#">Facebook</a>
+        <a href="#">Twitter</a>
+        <a href="#">Instagram</a>
+    </div>
+    <div class="caja">
+        <h2>Estamos en</h2>
+        <p>Avda. Constitución</p>
+        <p>13240 La Solana</p>
+    </div>
+    <div class="caja">
+        <h2>Email</h2>
+        <p>querico@gmail.com</p>
+    </div>
+  </footer>
+</body>
+</html>
